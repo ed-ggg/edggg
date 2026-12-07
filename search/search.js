@@ -223,6 +223,9 @@ const searchFunction = () => {
             case "cyoilz jm-n b26-0 1":
                 window.open('./planets/ggg72','_self');
                 break;
+            case "eotchorts tn-t c3-94 a 2":
+                window.open('./planets/ggg73','_self');
+                break;
         }
     }
 }

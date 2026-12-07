@@ -719,5 +719,15 @@
         "x":  -4435.37,
         "y":  -148.812,
         "z":  -6885.18
+       },
+       {
+        "pin": "green",
+        "text": "Eotchorts TN-T c3-94 A 2\nhttps://ed-ggg.github.io/edggg/planets/ggg73/",
+        "system": "Eotchorts TN-T c3-94",
+        "body": "A 2",
+        "link": "https://ed-ggg.github.io/edggg/planets/ggg73",
+        "x":  6732.90625,
+        "y":  1391.59375,
+        "z":  23421
        }
     ]}
