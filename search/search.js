@@ -226,6 +226,9 @@ const searchFunction = () => {
             case "eotchorts tn-t c3-94 a 2":
                 window.open('./planets/ggg73','_self');
                 break;
+             case "eotchorts yu-p d5-176 2":
+                window.open('./planets/ggg75','_self');
+                break;
         }
     }
 }

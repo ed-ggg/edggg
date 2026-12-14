@@ -729,5 +729,25 @@
         "x":  6732.90625,
         "y":  1391.59375,
         "z":  23421
+       },
+       {
+        "pin": "green",
+        "text": "Aucoths JA-J c11-0 ABC 5\nhttps://ed-ggg.github.io/edggg/planets/ggg74/",
+        "system": "Aucoths JA-J c11-0",
+        "body": "ABC 5",
+        "link": "https://ed-ggg.github.io/edggg/planets/ggg74",
+        "x":  -4963.406,
+        "y":  -404,
+        "z":  2001
+       },
+       {
+        "pin": "green",
+        "text": "Eotchorts YU-P d5-176 2\nhttps://ed-ggg.github.io/edggg/planets/ggg75/",
+        "system": "Eotchorts YU-P d5-176",
+        "body": "2",
+        "link": "https://ed-ggg.github.io/edggg/planets/ggg75",
+        "x":  6658.8125,
+        "y":  1455.5625,
+        "z":  23747.0625
        }
     ]}
